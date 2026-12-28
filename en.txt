@@ -1,0 +1,325 @@
+Главные|General
+Язык интерфейса|Interface language
+Язык интерфейса изменён|Interface language changed
+Перезапустите Arbor, чтобы применить выбранный язык.|Restart Arbor to apply the selected language.
+Arbor • Семейное древо|Arbor • Family Tree
+Выбрать или создать древо|Select or create a tree
+Поиск|Search
+Поиск по древу · Ctrl+F|Search tree · Ctrl+F
+Настройки|Settings
+Родственник|Relative
+Добавить к выбранной или главной персоне|Add to the selected or home person
+Включить тёмную тему|Switch to dark theme
+Включить светлую тему|Switch to light theme
+Фильтр|Filter
+Фильтры родства и поколений|Relationship and generation filters
+Уменьшить|Zoom out
+Увеличить|Zoom in
+Вписать|Fit
+Показать всё древо|Fit the entire tree
+Новое древо|New tree
+Переименовать|Rename
+Фильтр дерева|Tree filter
+Отмена|Cancel
+Применить|Apply
+Настройки дерева|Tree settings
+Разделы настроек|Settings sections
+Вписывать дерево при изменении размера окна|Fit the tree when resizing the window
+Снимать выделение щелчком по фону|Clear selection when clicking the background
+Подсвечивать главную ноду синим|Highlight the home person in blue
+Открывать окна внутри программы|Open dialogs inside the main window
+Разрешить менять размер встроенных окон|Allow resizing embedded dialogs
+Семьи|Families
+Папка семей|Family folder
+Удалить|Delete
+Импорт / экспорт|Import / Export
+Вид|Appearance
+Стиль карточек|Card style
+Семейный архив|Family archive
+Фотоплитка|Photo tile
+Окно выбора места|Place picker layout
+Меню добавления родственника|Add relative menu
+Орбита|Orbit
+Радиальное меню|Radial menu
+Прозрачные панели на главном экране|Transparent panels on the main screen
+Не показывать полосу заполнения ноды|Hide card completion bar
+Расширенные контакты|Extended contact fields
+Особое оформление карточек|Distinctive card styling
+Переключать камеру на новых родственников|Focus the view on new relatives
+Заполнять отчество по имени отца|Infer patronymics from fathers’ names
+Скрывать фамилию при рождении у мужчин|Hide birth surnames for men
+Показывать поля карточки как текст до редактирования|Show card fields as text until edited
+Режим «Анкета» в редакторе персоны|Questionnaire mode in the person editor
+Название древа|Tree name
+Название семьи|Family name
+Редактирование связей|Edit relationships
+Редактировать связи|Edit relationships
+Родители|Parents
+Дети|Children
+Партнёры|Partners
+Братья и сёстры|Siblings
+Друзья|Friends
+Родитель|Parent
+Ребёнок|Child
+Партнёр|Partner
+Партнёрша|Partner
+Брат/сестра|Sibling
+Друг|Friend
+Подруга|Friend
+Отец|Father
+Мать|Mother
+Сын|Son
+Дочь|Daughter
+Брат|Brother
+Сестра|Sister
+Супруг|Husband
+Супруга|Wife
+Папа|Father
+Мама|Mother
+Второй родитель|Second parent
+＋ Новая связь|＋ New relationship
+Сохранить|Save
+＋ Добавить родственника|＋ Add relative
+Снять отметку «Догадка»|Remove conjecture flag
+Пометить как догадку|Mark as conjecture
+Готово|Done
+Кому ещё добавить отца?|Who else should share this father?
+Кому ещё добавить мать?|Who else should share this mother?
+Не указан|Unspecified
+Текст (*.txt)|Text (*.txt)
+Импорт семьи|Import family
+Семья импортирована|Family imported
+Экспорт семьи|Export family
+Семья экспортирована|Family exported
+Экспорт древа|Export tree
+Другие действия|More actions
+Добавить родственника|Add relative
+Редактировать карточку|Edit person
+Умер|Deceased
+Умерла|Deceased
+Жив|Living
+Жива|Living
+Все персоны|Everyone
+Кровные с партнёрами|Blood relatives and partners
+Только кровные|Blood relatives only
+Предки и потомки|Ancestors and descendants
+Только предки|Ancestors only
+Только потомки|Descendants only
+Все поколения|All generations
+1 поколение|1 generation
+{} поколения|{} generations
+{} поколений|{} generations
+Кого показывать|People to show
+Глубина дерева|Tree depth
+Импорт|Import
+Экспорт|Export
+Список слева|List on the left
+Карта с поиском|Map with search
+Удалить семью?|Delete family?
+Переименовать древо|Rename tree
+{} • ПКМ для переименования|{} • Right-click to rename
+Персоны   {} из {}|People   {} of {}
+Редактировать связи · {}|Edit relationships · {}
+Карточка • {}|Person card • {}
+Удалить персону?|Delete person?
+Другие варианты →|More options →
+Ошибка чтения дерева|Could not read the tree
+Ошибка сохранения|Could not save
+Древо «{}» будет удалено из списка. Копия сохранится в папке deleted.|The tree “{}” will be removed from the list. A copy will be kept in the deleted folder.
+Ошибка удаления|Could not delete
+Главная персона|Home person
+Главная персона · {}|Home person · {}
+Ошибка выбора главной персоны|Could not set the home person
+Ошибка переименования|Could not rename
+Новая связь|New relationship
+Изменить тип связи|Change relationship type
+Тип связи|Relationship type
+Проверьте связи|Check relationships
+У персоны может быть не больше двух родителей.|A person can have at most two parents.
+Эти связи образуют цикл в родословной.|These relationships create a cycle in the family tree.
+Карточка «{}» и её связи будут удалены.|The card for “{}” and its relationships will be deleted.
+Ошибка импорта|Import failed
+Ошибка экспорта|Export failed
+Не удалось создать файл|Could not create the file
+Не удалось сохранить PNG|Could not save PNG
+Фильтр · {}|Filter · {}
+Импортировать семью из JSON|Import family from JSON
+Импортировать семью из TXT|Import family from TXT
+Импортировать семью из Markdown|Import family from Markdown
+Экспортировать открытую семью в JSON|Export current family to JSON
+Экспортировать открытую семью в TXT|Export current family to TXT
+Экспортировать открытую семью в Markdown|Export current family to Markdown
+Экспортировать дерево в PDF или PNG|Export tree to PDF or PNG
+Персона|Person
+Нет связей|No relationships
+Удалить связь|Remove relationship
+Действия · {}|Actions · {}
+Несколько мест можно разделить точкой с запятой|Separate multiple places with a semicolon
+Выбрать место на карте|Choose a place on the map
+Галерея|Gallery
+Добавить к списку|Add to list
+Смерть|Death
+Рождение|Birth
+Тип даты|Date type
+Год|Year
+Например, весной 1905 года|For example, spring 1905
+Карточка персоны|Person card
+Пол|Sex
+Статус|Status
+Дополнить|More details
+Биография|Biography
+Биография персоны|Person biography
+Основное|General
+Личность|Personal details
+Контакты|Contacts
+Семья|Family
+События|Events
+История жизни|Life story
+Детство, учёба, работа, важные встречи и воспоминания…|Childhood, education, work, encounters and memories…
+Фотография|Photo
+Фото (*.jpg *.jpeg *.png *.webp)|Images (*.jpg *.jpeg *.png *.webp)
+Фото|Photo
+Не удалось открыть изображение|Could not open the image
+Неизвестно|Unknown
+Рождение • Дата и место|Birth • Date and place
+Смерть • Дата и место|Death • Date and place
+Дата|Date
+Около|About
+До|Before
+После|After
+Текст|Text
+Между|Between
+Первая дата|First date
+Вторая дата|Second date
+Дата рождения|Birth date
+Дата смерти|Death date
+Место рождения|Birthplace
+Место смерти|Place of death
+Место проживания|Residence
+Редактирование|Editing
+Создание|Creating
+Кем приходится|Relationship
+Мужской|Male
+Женский|Female
+История из жизни|Life story
+Новая персона|New person
+Текст биографии|Biography text
+Изменить фотографии|Edit photos
+Добавить фотографию|Add photo
+Заменить фотографию|Replace photo
+Заполнено {}|{} complete
+Имя|Given name
+Заполните хотя бы одно поле имени или фамилии.|Enter a given name or surname.
+Заметки о контактах|Contact notes
+Удалить выбранное|Delete selected
+Символов  {}|Characters  {}
+События ({})|Events ({})
+Новое событие|New event
+Дата и событие|Date and event
+День|Day
+Месяц|Month
+Изменить дату рождения|Edit birth date
+Изменить дату смерти|Edit death date
+Укажите обе даты рождения для диапазона.|Enter both dates for the birth date range.
+Укажите год от 1 до 9999.|Enter a year from 1 to 9999.
+Для выбранного дня укажите месяц.|Select a month for the chosen day.
+Такого дня в выбранном месяце нет.|The selected month does not have that day.
+Добавить родственника • {}|Add relative • {}
+Фамилия|Surname
+Отчество|Patronymic
+Фамилия при рождении|Birth surname
+Нет указанных связей|No relationships recorded
+Смена статуса|Change status
+Очистить сохранённые сведения о смерти?|Clear the saved death details?
+Очистить|Clear
+Род занятий|Occupation
+Хобби|Hobbies
+Характер|Personality
+Внешность|Appearance
+Электронная почта|Email
+Домашний адрес|Home address
+Номер телефона|Phone number
+Телефон|Phone
+Адрес|Address
+Социальные сети|Social media
+Иные контакты|Other contacts
+Другие контакты|Other contacts
+Семейные заметки|Family notes
+＋ Добавить событие|＋ Add event
+＋ Добавить фотографию|＋ Add photo
+По дате|Sort by date
+Изменяется в разделе «Основное»|Edit under General
+Родитель • {}|Parent • {}
+Ребёнок • {}|Child • {}
+Партнёр • {}|Partner • {}
+Событие {}|Event {}
+Фотография {}|Photo {}
+Пока нет событий|No events yet
+Пока нет фотографий|No photos yet
+Родственники|Relatives
+Закрыть|Close
+Удалить персону|Delete person
+Потяните, чтобы изменить размер окна|Drag to resize the window
+Понятно|OK
+Поиск по имени, месту или дате|Search by name, place or date
+Показать на древе|Show in tree
+Открыть карточку|Open person card
+Фотографии|Photos
+Список персон|People
+{} из {}|{} of {}
+Ничего не найдено. Измените запрос.|No results. Try a different search.
+Добавьте фотографию в карточке персоны.|Add a photo in the person card.
+Сохранить изменения?|Save changes?
+В заметке есть несохранённые изменения.|The note has unsaved changes.
+Продолжить редактирование|Keep editing
+Не сохранять|Discard changes
+Выбор места|Choose a place
+Город или адрес|City or address
+Город, адрес или широта, долгота|City, address or latitude, longitude
+Найти|Search
+Выберите место или поставьте метку|Select a place or drop a pin
+Выбрать место|Select place
+Идёт поиск…|Searching…
+Карта загружена не полностью. Проверьте сеть.|The map has not fully loaded. Check your connection.
+Потяните, чтобы изменить ширину списка|Drag to resize the list
+Приблизить|Zoom in
+Отдалить|Zoom out
+Метка на карте|Map pin
+Проверьте координаты. Карта охватывает широты до ±85,05° и долготы до ±180°.|Check the coordinates. The map covers latitudes up to ±85.05° and longitudes up to ±180°.
+Место не найдено. Уточните запрос.|Place not found. Try a more specific search.
+Поиск недоступен. Проверьте подключение или введите координаты.|Search is unavailable. Check your connection or enter coordinates.
+Родитель уже указан|A parent is already listed
+Январь|January
+Февраль|February
+Март|March
+Апрель|April
+Май|May
+Июнь|June
+Июль|July
+Август|August
+Сентябрь|September
+Октябрь|October
+Ноябрь|November
+Декабрь|December
+января|January
+февраля|February
+марта|March
+апреля|April
+мая|May
+июня|June
+июля|July
+августа|August
+сентября|September
+октября|October
+ноября|November
+декабря|December
+между {} и {}|between {} and {}
+ок. {}|approx. {}
+до {}|before {}
+после {}|after {}
+Показывать возраст живых родственников|Show age for living relatives
+Возраст {}–{}|Age {}–{}
+{} год|{} year old
+{} года|{} years old
+{} лет|{} years old
+Напоминать о днях рождения родственников|Show birthday reminders for relatives

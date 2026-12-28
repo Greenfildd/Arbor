@@ -1,0 +1,8 @@
+# Keep personal trees, exports, screenshots, and local tooling out of Git.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/*.py
+!/en.txt
+!/chevron.svg
